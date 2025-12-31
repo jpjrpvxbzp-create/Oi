@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Meu Site</title>
+    <meta name="description" content="Site criado com Codex" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="container header">
+      <div>
+        <h1>Meu Site</h1>
+        <p class="subtitle">Um site simples, rápido e bonito.</p>
+      </div>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="hero-card">
+          <h2>Bem-vindo 👋</h2>
+          <p>
+            Este é um template inicial. Você pode editar textos, cores e seções.
+          </p>
+          <div class="buttons">
+            <a class="btn primary" href="#projetos">Ver projetos</a>
+            <button class="btn" id="themeBtn" type="button">Alternar tema</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre" class="section">
+        <h3>Sobre</h3>
+        <p>
+          Escreva aqui uma descrição sobre você/empresa. Ex: “Eu sou X e faço Y…”
+        </p>
+      </section>
+
+      <section id="projetos" class="section">
+        <h3>Projetos</h3>
+        <div class="grid">
+          <article class="card">
+            <h4>Projeto 1</h4>
+            <p>Descrição curta do projeto.</p>
+            <a class="link" href="#" target="_blank" rel="noreferrer">Abrir</a>
+          </article>
+
+          <article class="card">
+            <h4>Projeto 2</h4>
+            <p>Descrição curta do projeto.</p>
+            <a class="link" href="#" target="_blank" rel="noreferrer">Abrir</a>
+          </article>
+
+          <article class="card">
+            <h4>Projeto 3</h4>
+            <p>Descrição curta do projeto.</p>
+            <a class="link" href="#" target="_blank" rel="noreferrer">Abrir</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contato" class="section">
+        <h3>Contato</h3>
+        <form class="form" id="contactForm">
+          <label>
+            Nome
+            <input name="nome" placeholder="Seu nome" required />
+          </label>
+
+          <label>
+            Email
+            <input name="email" type="email" placeholder="seu@email.com" required />
+          </label>
+
+          <label>
+            Mensagem
+            <textarea name="mensagem" placeholder="Escreva sua mensagem..." rows="4" required></textarea>
+          </label>
+
+          <button class="btn primary" type="submit">Enviar</button>
+          <p class="hint" id="formHint"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <small>© <span id="year"></span> Meu Site — Feito com Codex</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
